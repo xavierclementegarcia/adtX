@@ -1,5 +1,7 @@
 # adtX-Manager v1.0.0
 
+![](Figures/adtx.png)
+
 ![version](https://img.shields.io/badge/version-1.0.0-blue)
 ![python](https://img.shields.io/badge/python-3.8%2B-blue)
 ![deps](https://img.shields.io/badge/dependencies-none-brightgreen)
